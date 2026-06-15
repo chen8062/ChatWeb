@@ -1,0 +1,14 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.web.json",
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx","src/**/*.vue","components.d.ts","auto-imports.d.ts"],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": { "@/*": ["./src/*"] },
+    "isolatedModules": false,
+    "ignoreDeprecations": "5.0",
+    "verbatimModuleSyntax": true,
+    "lib": ["ES2019", "DOM", "DOM.Iterable"],
+    "jsxImportSource": "vue"
+  },
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
