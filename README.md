@@ -2,10 +2,8 @@
 <p align="center"><strong>一个基于 Vue3 + Netty 的即时通讯（IM）聊天应用。<br>支持微信扫码登录、好友聊天、群聊、图片/语音/视频/文件等多种消息类型。</strong></p>
 
 <p align="center">
-  <a href="http://139.199.223.224"><img src="https://img.shields.io/badge/在线演示-立即体验-green?style=flat-square"></a>
   <a href="#技术栈"><img src="https://img.shields.io/badge/Vue-3.3-blue?style=flat-square&logo=vue.js"></a>
   <a href="#技术栈"><img src="https://img.shields.io/badge/TypeScript-5.1-blue?style=flat-square&logo=typescript"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square"></a>
 </p>
 
 ---
@@ -22,7 +20,6 @@ ChenChat 是一个全栈即时通讯系统的前端项目，提供与微信类�
 - 📋 **虚拟列表** — 大量消息的高性能渲染方案
 - ⚡ **CI/CD 自动部署** — GitHub Actions 自动构建部署
 
-> 🖥️ 在线演示：[http://139.199.223.224](http://139.199.223.224)  
 > 💡 后端项目地址：[ChenChat-Server](https://github.com/chen8062/ChenChat-main)
 
 ---
@@ -38,7 +35,7 @@ ChenChat 是一个全栈即时通讯系统的前端项目，提供与微信类�
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/chen8062/ChenChatWeb.git
+git clone https://github.com/chen8062/ChatWeb.git
 
 # 2. 进入目录并安装依赖
 cd ChenChatWeb
@@ -125,10 +122,3 @@ ChenChatWeb/
 ## 🔗 相关链接
 
 - **后端项目**: [ChenChat-Server](https://github.com/chen8062/ChenChat-main)
-- **原项目参考**: [MallChat](https://github.com/zongzibinbin/MallChat) / [MallChatWeb](https://github.com/Evansy/MallChatWeb)
-
----
-
-## 📄 License
-
-本项目基于 [Apache-2.0](LICENSE) 协议开源。
